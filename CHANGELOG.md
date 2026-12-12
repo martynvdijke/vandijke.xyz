@@ -1,3 +1,10 @@
+# [1.6.0](https://github.com/martynvdijke/vandijke.xyz/compare/v1.5.15...v1.6.0) (2026-12-12)
+
+
+### Features
+
+* **site:** fix search page and add project portfolio pages ([e74e7cf](https://github.com/martynvdijke/vandijke.xyz/commit/e74e7cfad4ca59ccf76ff5a34979771e7066350a))
+
 ## [1.5.15](https://github.com/martynvdijke/vandijke.xyz/compare/v1.5.14...v1.5.15) (2026-12-12)
 
 ## [1.5.14](https://github.com/martynvdijke/vandijke.xyz/compare/v1.5.13...v1.5.14) (2026-12-08)
