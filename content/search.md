@@ -1,7 +1,7 @@
 ---
 title: "Search"
 layout: "search"
-description: "But your search keywords in here."
+description: "Search posts, projects and pages across the site."
 summary: "search"
-placeholder: "search"
+placeholder: "Search the site"
 ---

@@ -11,6 +11,8 @@ repos:
       - id: end-of-file-fixer
       - id: check-yaml
       - id: check-json
+        # Hugo output templates are Go templates, not parseable JSON.
+        exclude: ^layouts/.*\.json$
       - id: check-merge-conflict
       - id: check-added-large-files
         args: ["--maxkb=2048"]
