@@ -1,3 +1,10 @@
+# [1.7.0](https://github.com/martynvdijke/vandijke.xyz/compare/v1.6.3...v1.7.0) (2026-12-15)
+
+
+### Features
+
+* **ui:** highlight search matches, add homepage projects and nav fixes ([4ce48db](https://github.com/martynvdijke/vandijke.xyz/commit/4ce48db207880ca018f337c4a0c868a48bb0e3e6))
+
 ## [1.6.3](https://github.com/martynvdijke/vandijke.xyz/compare/v1.6.2...v1.6.3) (2026-12-15)
 
 ## [1.6.2](https://github.com/martynvdijke/vandijke.xyz/compare/v1.6.1...v1.6.2) (2026-12-14)
