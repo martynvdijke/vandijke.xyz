@@ -1,7 +1,7 @@
 # -- Main Menu --
 # The main menu is displayed in the header at the top of the page.
 # Acceptable parameters are name, pageRef, page, url, title, weight.
-# 
+#
 # The simplest menu configuration is to provide:
 #   name = The name to be displayed for this menu link
 #   pageRef = The identifier of the page or section to link to
@@ -47,10 +47,11 @@
 #  pageRef = "categories"
 #  weight = 20
 
-[[main]]
-  name = "Blog"
-  pageRef = "blog"
-  weight = 5
+# Blog is hidden while content/blog has no posts; re-enable this entry when it does.
+# [[main]]
+#   name = "Blog"
+#   pageRef = "blog"
+#   weight = 5
 
 [[main]]
   name = "Projects"

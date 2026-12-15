@@ -1,0 +1,51 @@
+{{ $projectsSection := site.GetPage "section" "projects" }}
+{{ $projects := $projectsSection.RegularPages }}
+{{ if $projects }}
+  {{ $selected := slice }}
+  {{ range site.Params.homepage.featuredProjects | default slice }}
+    {{ with site.GetPage (printf "/projects/%s" .) }}
+      {{ $selected = $selected | append . }}
+    {{ end }}
+  {{ end }}
+  {{ if eq (len $selected) 0 }}
+    {{ $selected = first 6 $projects.ByDate.Reverse }}
+  {{ end }}
+  {{ $selected = first 6 $selected }}
+  <section class="home-projects" aria-labelledby="home-projects-title">
+    <div class="home-projects__header">
+      <div>
+        <p class="home-projects__eyebrow">Homelab</p>
+        <h2 class="home-projects__title" id="home-projects-title">Projects</h2>
+        <p class="home-projects__subtitle">
+          Self-hosted tools and experiments I build and run.
+        </p>
+      </div>
+      {{ with $projectsSection }}
+        <a class="home-projects__all" href="{{ .RelPermalink }}">
+          All {{ len $projects }} projects &rarr;
+        </a>
+      {{ end }}
+    </div>
+    <div class="home-projects__grid">
+      {{ range $selected }}
+        <article class="project-card">
+          <h3 class="project-card__title">
+            <a class="project-card__link" href="{{ .RelPermalink }}">
+              {{ .Title | emojify }}
+            </a>
+          </h3>
+          {{ with .Description }}
+            <p class="project-card__desc">{{ . | plainify }}</p>
+          {{ end }}
+          {{ with .Params.tags }}
+            <div class="project-card__tags">
+              {{ range first 3 . }}
+                <span class="project-card__tag">#{{ . }}</span>
+              {{ end }}
+            </div>
+          {{ end }}
+        </article>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

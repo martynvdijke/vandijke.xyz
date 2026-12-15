@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <div class="home-profile">
+    {{ if .Site.Params.homepage.layoutSwitcher | default false }}
+      {{ partial "home/layout-switcher.html" . }}
+    {{ else }}
+      {{ $partial := print "home/" .Site.Params.homepage.layout ".html" }}
+      {{ if templates.Exists ( printf "partials/%s" $partial ) }}
+        {{ partial $partial . }}
+      {{ else }}
+        {{ partial "home/profile.html" . }}
+      {{ end }}
+    {{ end }}
+  </div>
+  <section>
+    {{ partial "recent-articles/main.html" . }}
+  </section>
+  {{ partial "home/projects.html" . }}
+{{ end }}

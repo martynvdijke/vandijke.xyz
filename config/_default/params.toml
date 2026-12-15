@@ -72,6 +72,9 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   showRecentItems = 5
   showMoreLink = false
   showMoreLinkDest = "/posts/"
+  # Project slugs shown on the profile home grid (content/projects/<slug>.md).
+  # Leave empty to fall back to the six most recent projects.
+  featuredProjects = ["immich-swipe", "listsync", "loudify", "villum", "traces", "datey"]
   cardView = false
   cardViewScreenWidth = false
   layoutBackgroundBlur = false # only used when layout equals background
