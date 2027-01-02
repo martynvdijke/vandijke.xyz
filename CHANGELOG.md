@@ -1,3 +1,5 @@
+## [1.7.10](https://github.com/martynvdijke/vandijke.xyz/compare/v1.7.9...v1.7.10) (2027-01-02)
+
 ## [1.7.9](https://github.com/martynvdijke/vandijke.xyz/compare/v1.7.8...v1.7.9) (2026-12-31)
 
 ## [1.7.8](https://github.com/martynvdijke/vandijke.xyz/compare/v1.7.7...v1.7.8) (2026-12-30)
